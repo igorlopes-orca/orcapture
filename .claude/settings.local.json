@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(TOKEN=\"eyJhbGciOiJSUzI1NiIsImtpZCI6IjI1M2MwNGY1MDkwNGI2NTdkMjIzN2ZhMzc4NTRhNTc2MDI4NDZmNDkifQ.eyJhdWQiOlsiaHR0cHM6Ly9rdWJlcm5ldGVzLmRlZmF1bHQuc3ZjIl0sImV4cCI6MTc3MDA3NDUyMiwiaWF0IjoxNzcwMDcwOTIyLCJpc3MiOiJodHRwczovL29pZGMuZWtzLmV1LWNlbnRyYWwtMS5hbWF6b25hd3MuY29tL2lkL0RENDhGNjhEMTBBOTVDQzcyRkZBNzcxNTQwMjM2OEY5IiwianRpIjoiNmZmMzcwZjgtYjNjZS00ZjYyLWJmMzctOTYxYjVlYzcwNTBhIiwia3ViZXJuZXRlcy5pbyI6eyJuYW1lc3BhY2UiOiJjdGYtbGVha3ktZmlzaGluZy1uZXQiLCJub2RlIjp7Im5hbWUiOiJpcC0xMC0wLTItNzAuZXUtY2VudHJhbC0xLmNvbXB1dGUuaW50ZXJuYWwiLCJ1aWQiOiI3MjRjODYyYi0xNDVmLTRmYWItYmJmNi1hOWJjMDQzNTc2NTYifSwicG9kIjp7Im5hbWUiOiJkZWVwLXNlYS1yZXNlYXJjaC1zdGF0aW9uLTY5YzZjNGI4NmYtbms1eDkiLCJ1aWQiOiJlYTY5NjMxNC1hM2FkLTQwZWUtYWVjNC1kOWY2MGY0NDhmMDgifSwic2VydmljZWFjY291bnQiOnsibmFtZSI6ImRlZXAtc2VhLXJlc2VhcmNoZXItc2EiLCJ1aWQiOiI1ODNkYzM1Yy1mNDE0LTRjYTMtYWQ5Ny0yOGM1MWJiMTAzZjYifX0sIm5iZiI6MTc3MDA3MDkyMiwic3ViIjoic3lzdGVtOnNlcnZpY2VhY2NvdW50OmN0Zi1sZWFreS1maXNoaW5nLW5ldDpkZWVwLXNlYS1yZXNlYXJjaGVyLXNhIn0.gPWyF9I5YQCPwFnNZ6xU_i9K6-Zww-4inf9t0S3s4Vr2224WfPvuJQIk0jjQbgUWNVhrQYGBAGCkY2_Eh07IcWxI4k8CTPOIe6KBxnq24JRwD6B6mghl_uDMU5AVnH8dTsYOuCwXGRMJEaBRbnVqiKiYIlqYyyd3JnVnmBZ6ZGz6qpDJ8Jt4GFEd4alzvpn2_sGOzfr3C9KCt0Kd2vjfVCEEgYaRvhqu5A8fxH1vRAmDhrQhYz4-kGV-sDDq706g_wnPImkEiGoFZgDXSDXU67-IYoeLaUwjVfBJRkRD74exu0EECjqeOzTcvBlyqK4vDCQmWTwOPM0x0M_twGjh3A\")",
+      "Bash(find:*)",
+      "Bash(chmod:*)",
+      "Bash(ssh:*)",
+      "Bash(aws lambda get-function:*)",
+      "Bash(gh run list:*)",
+      "Bash(gh run view:*)",
+      "Bash(jq:*)"
+    ]
+  }
+}
